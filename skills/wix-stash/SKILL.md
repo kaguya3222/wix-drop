@@ -1,5 +1,5 @@
 ---
-name: wix-drop
+name: wix-stash
 description: Publish or update static sites on Wix Stash and review comments on drop.wix.com/a/ links.
 ---
 
