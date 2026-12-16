@@ -1,6 +1,6 @@
 ---
-name: wix-stash
-description: Publish or update static sites on Wix Stash and review comments on drop.wix.com/a/ links.
+name: wix-drop
+description: Publish or update static sites on Wix Drop and review comments on drop.wix.com/a/ links.
 ---
 
 Run `npx -y @wix/stash-cli@1.0.4 <command>`. Use `--help` or `comments --help` for syntax. If signed out, run `auth login` and let the user finish in the browser.
