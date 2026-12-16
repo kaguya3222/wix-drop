@@ -6,7 +6,7 @@ Unofficial preview for Wix Drop. Ask your agent to publish a static site, update
 npx skills add kaguya3222/wix-drop
 ```
 
-Your agent needs a shell, Node.js and access to `@wix/stash-cli@1.0.4` through your configured npm registry. It runs the CLI on demand and opens Wix sign-in when needed.
+Your agent needs a shell, Node.js and access to `@wix/drop-cli@1.0.0` through your configured npm registry. It runs the CLI on demand and opens Wix sign-in when needed.
 
 Try asking your agent to “Publish the static site in dist to Wix Drop and send me the link.”
 
